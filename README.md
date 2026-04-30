@@ -1,5 +1,8 @@
 # Architecture String
 
+> [!NOTE]
+> Moved to <https://go.nwlabs.dev/x/arch/v2>.
+
 Provides a friendly _U.S. English_ description of the current OS and CPU architecture.
 
 ```go
